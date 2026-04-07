@@ -1,7 +1,11 @@
-const add = require('./add'); // importing from add.js (previously created) or change to './index' if needed.
+const { add, subtract } = require('./add');
 
 if (add(2, 3) !== 5) {
   throw new Error("Test failed: add(2, 3) must equal 5.");
 }
 
-console.log("Test passed");
+if (subtract(5, 2) !== 3) {
+  throw new Error("Test failed: subtract(5, 2) must equal 3.");
+}
+
+console.log("All tests passed!");
